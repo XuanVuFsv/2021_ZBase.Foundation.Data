@@ -8,5 +8,8 @@ namespace ZBase.Foundation.Data.Samples
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         protected override MapRegionId Convert(MapRegionIdData value)
             => value;
+
+        protected override MapRegionIdData GetId(in MapRegionData data)
+            => data.Id;
     }
 }
